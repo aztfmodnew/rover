@@ -89,6 +89,7 @@ RUN set -e && \
         gpg-agent \
         jq \
         less \
+        libicu-dev \
         locales \
         make \
         python3-dev \
